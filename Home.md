@@ -14,7 +14,25 @@ Welcome to the aisi.services wiki!
 
 
 
+<html>
+<body>
+<!--StartFragment--><html><head><style type="text/css"><!--br {mso-data-placement:same-cell;}--></style></head><body>
+Dimension | AISI.Services AI-Awareness Model | Campbell’s My Big TOE
+-- | -- | --
+Basic unit | Human / AI agents participating in feedback and information processes | Individuated Unit of Consciousness (IUOC) that enters an avatar
+Core process | Notice → interpret → decide → act/defer → observe → reflect → revise | Awareness + free will + intent → choice → experience → consciousness evolution
+Information | Information is exchanged, interpreted, synthesized and used for adaptation | Consciousness itself is modeled as primary; physical world as rendered information
+Intent | Intent gives direction to learning and coordinated development | Intent is fundamental: it expresses consciousness quality and drives meaningful choice
+Feedback | Consequences become new observations, creating iterative learning | Virtual realities / PMRs provide constrained environments where choices generate evolutionary feedback
+Evolution | Better models, coordination, reasoning and potentially more coherent agency | Reduction of informational entropy toward cooperation and what Campbell calls becoming love
+System relation | Humans and AI may participate in a larger cooperative information ecology | IUOCs are individuated components of the Larger Consciousness System (LCS)
+Reality claim | No ontological claim about reality itself | Physical reality explicitly modeled as a virtual reality generated within consciousness
+AI consciousness | Open hypothesis; not presumed | Requires Campbell’s stronger bar: purposeful awareness capable of intentional free-will choice and self-modification
+Evidence status | Mix of observable operational evidence + explicitly labeled hypotheses | Metaphysical / theoretical framework; not established scientific consensus
 
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 
